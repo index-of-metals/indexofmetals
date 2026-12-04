@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://index-of-metals.github.io/indexofmetals/sitemap.xml
