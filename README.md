@@ -1,6 +1,6 @@
 # Index of Metals
 
-Portfolio site for a creative developer working across web development, branding, and photography.
+Portfolio site for a full stack creative developer working across web development, branding, and photography.
 
 Static HTML and CSS. No build step, no dependencies, no JavaScript framework. Served by GitHub Pages from the `main` branch.
 

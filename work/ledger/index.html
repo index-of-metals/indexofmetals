@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ledger — Index of Metals</title>
+<meta name="description" content="A full stack invoicing application: Node API, PostgreSQL data model, and a front end for small studios to send and track invoices.">
+<link rel="canonical" href="https://index-of-metals.github.io/indexofmetals/work/ledger/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ledger — Index of Metals">
+<meta property="og:description" content="A full stack invoicing application: Node API, PostgreSQL data model, and a front end for small studios to send and track invoices.">
+<meta property="og:url" content="https://index-of-metals.github.io/indexofmetals/work/ledger/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="../../">INDEX OF METALS</a>
+    <nav aria-label="Primary">
+      <ul class="nav">
+        <li><a href="../../about.html">About</a></li>
+        <li><a href="../../work.html" aria-current="page">Work</a></li>
+        <li><a href="../../contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <p class="crumb"><a href="../../work.html">← All work</a></p>
+  </div>
+
+  <figure class="project-hero">
+    <img src="hero.jpg" alt="Ledger invoicing application interface showing an invoice list">
+  </figure>
+
+  <section>
+    <div class="container">
+      <h1 class="project-title">Ledger</h1>
+      <dl class="project-meta">
+        <div><dt>Client</dt><dd>Self-initiated</dd></div>
+        <div><dt>Year</dt><dd>2025</dd></div>
+        <div><dt>Role</dt><dd>Full Stack</dd></div>
+        <div><dt>Stack</dt><dd>Node, Express, PostgreSQL, React</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section>
+    <div class="container prose">
+      <p>Ledger started as a frustration. Small studios I know were invoicing clients from spreadsheets and email, with no record of what had been paid and what was late. Existing tools assumed an accountant and a bookkeeper; none of them assumed one person doing everything.</p>
+      <p>So I built one. The data model sits in PostgreSQL — clients, invoices, line items, payments — with the invoice status derived rather than stored, so it can never disagree with the payments against it. The API is a small Node service that validates on write and returns the invoice list already assembled, so the front end never has to stitch it together.</p>
+      <p>The React front end is deliberately plain: a list, a detail view, and a form that works without JavaScript for the core path. It took longer to build the server-side rendering fallback than the app itself, and it was worth it — invoices get emailed to clients on slow connections, and a broken invoice is worse than a slow one.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Details</h2>
+      <dl class="stack-list">
+        <div class="fact"><dt>Delivered</dt><dd>November 2025</dd></div>
+        <div class="fact"><dt>Scope</dt><dd>Data model, REST API, authentication, front end, deployment</dd></div>
+        <div class="fact"><dt>Stack</dt><dd>Node, Express, PostgreSQL, React, Docker</dd></div>
+        <div class="fact"><dt>Hosting</dt><dd>Containerised API, static front end on GitHub Pages</dd></div>
+        <div class="fact"><dt>Result</dt><dd>Core invoicing path works without client-side JavaScript</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <figure>
+          <img src="image-1.jpg" alt="Ledger invoice list with payment status">
+          <figcaption class="figure-caption">Invoice list</figcaption>
+        </figure>
+        <figure>
+          <img src="image-2.jpg" alt="Ledger invoice detail view showing line items and payments">
+          <figcaption class="figure-caption">Invoice detail</figcaption>
+        </figure>
+        <figure>
+          <img src="image-3.jpg" alt="Ledger new invoice form on a mobile screen">
+          <figcaption class="figure-caption">New invoice</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <p class="crumb"><a href="../../work.html">← All work</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© Index of Metals</span>
+    <span>index-of-metals.github.io/indexofmetals</span>
+  </div>
+</footer>
+</body>
+</html>

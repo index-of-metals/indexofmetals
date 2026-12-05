@@ -26,6 +26,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://index-of-metals.github.io/indexofmetals/work/ledger/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://index-of-metals.github.io/indexofmetals/work/fieldnotes/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
